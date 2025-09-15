@@ -1,0 +1,738 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-09-12T15:33:35.269580" rpa="false" schemaversion="5">
+<suite id="s1" name="HRLITE" source="C:\project\test\Test_cases">
+<suite id="s1-s1" name="Test" source="C:\project\test\Test_cases\test.robot">
+<test id="s1-s1-t1" name="login1" line="15">
+<kw name="Launch browser test" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:33:35.490784" level="INFO">Opening browser 'chrome' to base url 'https://www.facebook.com/'.</msg>
+<arg>https://www.facebook.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-12T15:33:35.490599" elapsed="7.921981"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-12T15:33:43.412786" elapsed="0.036906"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-12T15:33:43.449929" elapsed="0.000792"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:33:35.490023" elapsed="7.960775"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:33:43.451293" level="INFO">${tcname} = test1</msg>
+<arg>${tcname}</arg>
+<arg>test1</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-12T15:33:43.451063" elapsed="0.000282"/>
+</kw>
+<kw name="Take Screenshot TestRail">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:33:43.451949" level="INFO">${screenshot_dir} = Screenshots/Login/login1</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots/Login/${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-12T15:33:43.451810" elapsed="0.000161"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-12T15:33:43.452678" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\test\Screenshots\Login\login1"&gt;C:\project\test\Screenshots\Login\login1&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-12T15:33:43.452045" elapsed="0.000684"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:33:43.648463" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Login/login1/test1-screenshot-3.png"&gt;&lt;img src="Screenshots/Login/login1/test1-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-12T15:33:43.648607" level="INFO">${path} = C:\project\test\windows-reports\Screenshots\Login\login1\test1-screenshot-3.png</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-12T15:33:43.452818" elapsed="0.195814"/>
+</kw>
+<kw name="Set TestRail Property">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-12T15:33:43.649278" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\Login\login1\test1-screenshot-3.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-12T15:33:43.649052" elapsed="0.000266"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-12T15:33:43.648809" elapsed="0.000567"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:33:43.451586" elapsed="0.197837"/>
+</kw>
+<kw name="Take Screenshot TestRail">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:33:43.649963" level="INFO">${screenshot_dir} = Screenshots/Login/login1</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots/Login/${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-12T15:33:43.649828" elapsed="0.000162"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-12T15:33:43.650224" level="INFO" html="true">Directory '&lt;a href="file://C:\project\test\Screenshots\Login\login1"&gt;C:\project\test\Screenshots\Login\login1&lt;/a&gt;' already exists.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-12T15:33:43.650080" elapsed="0.000186"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:33:43.750030" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Login/login1/test1-screenshot-4.png"&gt;&lt;img src="Screenshots/Login/login1/test1-screenshot-4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-12T15:33:43.750150" level="INFO">${path} = C:\project\test\windows-reports\Screenshots\Login\login1\test1-screenshot-4.png</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-12T15:33:43.650345" elapsed="0.099829"/>
+</kw>
+<kw name="Set TestRail Property">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-12T15:33:43.750778" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\Login\login1\test1-screenshot-3.png 
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\Login\login1\test1-screenshot-4.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-12T15:33:43.750578" elapsed="0.000240"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-12T15:33:43.750344" elapsed="0.000527"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:33:43.649642" elapsed="0.101272"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-12T15:33:44.751829" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-12T15:33:43.751109" elapsed="1.000837"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-09-12T15:33:44.752334" elapsed="2.223452"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\Login\login1\test1-screenshot-3.png 
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\Login\login1\test1-screenshot-4.png</doc>
+<status status="PASS" start="2025-09-12T15:33:35.489533" elapsed="11.486479"/>
+</test>
+<test id="s1-s1-t2" name="login2" line="21">
+<kw name="Launch browser test" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:33:46.977294" level="INFO">Opening browser 'chrome' to base url 'https://www.facebook.com/'.</msg>
+<arg>https://www.facebook.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-12T15:33:46.977155" elapsed="5.630382"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-12T15:33:52.607764" elapsed="0.026266"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-12T15:33:52.634196" elapsed="0.000649"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:33:46.976940" elapsed="5.657972"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:33:52.635300" level="INFO">${tcname} = test2</msg>
+<arg>${tcname}</arg>
+<arg>test2</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-12T15:33:52.635123" elapsed="0.000348"/>
+</kw>
+<kw name="Take Screenshot TestRail">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:33:52.635931" level="INFO">${screenshot_dir} = Screenshots/Login/login2</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots/Login/${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-12T15:33:52.635818" elapsed="0.000134"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-12T15:33:53.263322" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\test\Screenshots\Login\login2"&gt;C:\project\test\Screenshots\Login\login2&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-12T15:33:52.636028" elapsed="0.627419"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:33:53.351757" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Login/login2/test2-screenshot-2.png"&gt;&lt;img src="Screenshots/Login/login2/test2-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-12T15:33:53.351897" level="INFO">${path} = C:\project\test\windows-reports\Screenshots\Login\login2\test2-screenshot-2.png</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-12T15:33:53.263611" elapsed="0.088320"/>
+</kw>
+<kw name="Set TestRail Property">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-12T15:33:53.352623" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\Login\login2\test2-screenshot-2.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-12T15:33:53.352410" elapsed="0.000254"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-12T15:33:53.352128" elapsed="0.000589"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:33:52.635652" elapsed="0.717109"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-12T15:33:54.353306" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-12T15:33:53.352947" elapsed="1.000478"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-09-12T15:33:54.353803" elapsed="2.443717"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\Login\login2\test2-screenshot-2.png</doc>
+<status status="PASS" start="2025-09-12T15:33:46.976593" elapsed="9.821158"/>
+</test>
+<test id="s1-s1-t3" name="login3" line="25">
+<kw name="Launch browser test" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:33:56.799023" level="INFO">Opening browser 'chrome' to base url 'https://www.facebook.com/'.</msg>
+<arg>https://www.facebook.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-12T15:33:56.798874" elapsed="6.635463"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-12T15:34:03.434524" elapsed="0.031232"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-12T15:34:03.465923" elapsed="0.000799"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:33:56.798627" elapsed="6.668161"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:34:03.467250" level="INFO">${tcname} = test3</msg>
+<arg>${tcname}</arg>
+<arg>test3</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-12T15:34:03.467042" elapsed="0.000255"/>
+</kw>
+<kw name="Take Screenshot TestRail">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:34:03.467806" level="INFO">${screenshot_dir} = Screenshots/Login/login3</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots/Login/${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-12T15:34:03.467685" elapsed="0.000143"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-12T15:34:03.468340" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\test\Screenshots\Login\login3"&gt;C:\project\test\Screenshots\Login\login3&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-12T15:34:03.467906" elapsed="0.000495"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:34:03.568433" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Login/login3/test3-screenshot-2.png"&gt;&lt;img src="Screenshots/Login/login3/test3-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-12T15:34:03.568584" level="INFO">${path} = C:\project\test\windows-reports\Screenshots\Login\login3\test3-screenshot-2.png</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-12T15:34:03.468510" elapsed="0.100106"/>
+</kw>
+<kw name="Set TestRail Property">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-12T15:34:03.571701" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\Login\login3\test3-screenshot-2.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-12T15:34:03.569032" elapsed="0.002718"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-12T15:34:03.568796" elapsed="0.003015"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:34:03.467503" elapsed="0.104351"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-12T15:34:04.572619" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-12T15:34:03.572033" elapsed="1.000709"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-09-12T15:34:04.573252" elapsed="2.092854"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\Login\login3\test3-screenshot-2.png</doc>
+<status status="PASS" start="2025-09-12T15:33:56.798286" elapsed="9.868071"/>
+</test>
+<test id="s1-s1-t4" name="login4" line="29">
+<kw name="Launch browser test" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:34:06.667643" level="INFO">Opening browser 'chrome' to base url 'https://www.facebook.com/'.</msg>
+<arg>https://www.facebook.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-12T15:34:06.667493" elapsed="7.295591"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-12T15:34:13.963259" elapsed="0.019321"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-12T15:34:13.982844" elapsed="0.000651"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:34:06.667250" elapsed="7.316319"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:34:13.983945" level="INFO">${tcname} = test4</msg>
+<arg>${tcname}</arg>
+<arg>test4</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-12T15:34:13.983783" elapsed="0.000198"/>
+</kw>
+<kw name="Take Screenshot TestRail">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:34:13.984430" level="INFO">${screenshot_dir} = Screenshots/Login/login4</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots/Login/${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-12T15:34:13.984318" elapsed="0.000133"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-12T15:34:13.984857" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\test\Screenshots\Login\login4"&gt;C:\project\test\Screenshots\Login\login4&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-12T15:34:13.984521" elapsed="0.000383"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:34:14.101853" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Login/login4/test4-screenshot-2.png"&gt;&lt;img src="Screenshots/Login/login4/test4-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-12T15:34:14.101974" level="INFO">${path} = C:\project\test\windows-reports\Screenshots\Login\login4\test4-screenshot-2.png</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-12T15:34:13.984991" elapsed="0.117008"/>
+</kw>
+<kw name="Set TestRail Property">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-12T15:34:14.102616" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\Login\login4\test4-screenshot-2.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-12T15:34:14.102412" elapsed="0.000246"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-12T15:34:14.102167" elapsed="0.000547"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:34:13.984157" elapsed="0.118600"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-12T15:34:15.103090" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-12T15:34:14.102935" elapsed="1.000274"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-09-12T15:34:15.103591" elapsed="2.082655"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\Login\login4\test4-screenshot-2.png</doc>
+<status status="PASS" start="2025-09-12T15:34:06.666934" elapsed="10.519541"/>
+</test>
+<status status="PASS" start="2025-09-12T15:33:35.291584" elapsed="41.895567"/>
+</suite>
+<suite id="s1-s2" name="Test2" source="C:\project\test\Test_cases\test2.robot">
+<test id="s1-s2-t1" name="test1" line="15">
+<kw name="Launch browser test" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:34:17.192160" level="INFO">Opening browser 'chrome' to base url 'https://www.facebook.com/'.</msg>
+<arg>https://www.facebook.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-12T15:34:17.192026" elapsed="5.353191"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-12T15:34:22.545393" elapsed="0.018406"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-12T15:34:22.563971" elapsed="0.000726"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:34:17.191804" elapsed="5.372993"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:34:22.565204" level="INFO">${tcname} = test1</msg>
+<arg>${tcname}</arg>
+<arg>test1</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-12T15:34:22.565034" elapsed="0.000205"/>
+</kw>
+<kw name="Take Screenshot TestRail">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:34:22.565746" level="INFO">${screenshot_dir} = Screenshots/test2/test1</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots/test2/${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-12T15:34:22.565620" elapsed="0.000148"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-12T15:34:22.566311" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\test\Screenshots\test2\test1"&gt;C:\project\test\Screenshots\test2\test1&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-12T15:34:22.565850" elapsed="0.000510"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:34:23.198225" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/test2/test1/test1-screenshot-3.png"&gt;&lt;img src="Screenshots/test2/test1/test1-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-12T15:34:23.198366" level="INFO">${path} = C:\project\test\windows-reports\Screenshots\test2\test1\test1-screenshot-3.png</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-12T15:34:22.566448" elapsed="0.631946"/>
+</kw>
+<kw name="Set TestRail Property">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-12T15:34:23.199054" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\test2\test1\test1-screenshot-3.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-12T15:34:23.198857" elapsed="0.000238"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-12T15:34:23.198597" elapsed="0.000552"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:34:22.565432" elapsed="0.633761"/>
+</kw>
+<kw name="Take Screenshot TestRail">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:34:23.199645" level="INFO">${screenshot_dir} = Screenshots/test2/test1</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots/test2/${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-12T15:34:23.199537" elapsed="0.000130"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-12T15:34:23.199859" level="INFO" html="true">Directory '&lt;a href="file://C:\project\test\Screenshots\test2\test1"&gt;C:\project\test\Screenshots\test2\test1&lt;/a&gt;' already exists.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-12T15:34:23.199738" elapsed="0.000161"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:34:23.283250" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/test2/test1/test1-screenshot-4.png"&gt;&lt;img src="Screenshots/test2/test1/test1-screenshot-4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-12T15:34:23.283381" level="INFO">${path} = C:\project\test\windows-reports\Screenshots\test2\test1\test1-screenshot-4.png</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-12T15:34:23.200262" elapsed="0.083147"/>
+</kw>
+<kw name="Set TestRail Property">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-12T15:34:23.284069" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\test2\test1\test1-screenshot-3.png 
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\test2\test1\test1-screenshot-4.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-12T15:34:23.283876" elapsed="0.000230"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-12T15:34:23.283603" elapsed="0.000555"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:34:23.199387" elapsed="0.084814"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-12T15:34:24.285080" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-12T15:34:23.284372" elapsed="1.000830"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-09-12T15:34:24.285593" elapsed="2.107854"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\test2\test1\test1-screenshot-3.png 
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\test2\test1\test1-screenshot-4.png</doc>
+<status status="PASS" start="2025-09-12T15:34:17.191498" elapsed="9.202166"/>
+</test>
+<test id="s1-s2-t2" name="test2" line="21">
+<kw name="Launch browser test" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:34:26.394855" level="INFO">Opening browser 'chrome' to base url 'https://www.facebook.com/'.</msg>
+<arg>https://www.facebook.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-12T15:34:26.394730" elapsed="7.335195"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-12T15:34:33.730099" elapsed="0.032008"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-12T15:34:33.762460" elapsed="0.000877"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:34:26.394488" elapsed="7.368945"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:34:33.763862" level="INFO">${tcname} = test2</msg>
+<arg>${tcname}</arg>
+<arg>test2</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-12T15:34:33.763673" elapsed="0.000224"/>
+</kw>
+<kw name="Take Screenshot TestRail">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:34:33.764357" level="INFO">${screenshot_dir} = Screenshots/test2/test2</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots/test2/${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-12T15:34:33.764239" elapsed="0.000139"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-12T15:34:34.201090" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\test\Screenshots\test2\test2"&gt;C:\project\test\Screenshots\test2\test2&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-12T15:34:33.764449" elapsed="0.436769"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:34:34.327281" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/test2/test2/test2-screenshot-2.png"&gt;&lt;img src="Screenshots/test2/test2/test2-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-12T15:34:34.327398" level="INFO">${path} = C:\project\test\windows-reports\Screenshots\test2\test2\test2-screenshot-2.png</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-12T15:34:34.201398" elapsed="0.126024"/>
+</kw>
+<kw name="Set TestRail Property">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-12T15:34:34.328032" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\test2\test2\test2-screenshot-2.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-12T15:34:34.327833" elapsed="0.000236"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-12T15:34:34.327595" elapsed="0.000528"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:34:33.764074" elapsed="0.564092"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-12T15:34:35.328752" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-12T15:34:34.328335" elapsed="1.000550"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-09-12T15:34:35.329277" elapsed="2.083205"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\test2\test2\test2-screenshot-2.png</doc>
+<status status="PASS" start="2025-09-12T15:34:26.394141" elapsed="11.018553"/>
+</test>
+<test id="s1-s2-t3" name="test3" line="25">
+<kw name="Launch browser test" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:34:37.413879" level="INFO">Opening browser 'chrome' to base url 'https://www.facebook.com/'.</msg>
+<arg>https://www.facebook.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-12T15:34:37.413754" elapsed="11.482920"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-12T15:34:48.896850" elapsed="0.019255"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-12T15:34:48.916332" elapsed="0.000851"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:34:37.413552" elapsed="11.503710"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:34:48.917708" level="INFO">${tcname} = test3</msg>
+<arg>${tcname}</arg>
+<arg>test3</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-12T15:34:48.917515" elapsed="0.000237"/>
+</kw>
+<kw name="Take Screenshot TestRail">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:34:48.918242" level="INFO">${screenshot_dir} = Screenshots/test2/test3</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots/test2/${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-12T15:34:48.918122" elapsed="0.000141"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-12T15:34:48.918778" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\test\Screenshots\test2\test3"&gt;C:\project\test\Screenshots\test2\test3&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-12T15:34:48.918431" elapsed="0.000400"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:34:49.033584" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/test2/test3/test3-screenshot-2.png"&gt;&lt;img src="Screenshots/test2/test3/test3-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-12T15:34:49.033708" level="INFO">${path} = C:\project\test\windows-reports\Screenshots\test2\test3\test3-screenshot-2.png</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-12T15:34:48.918917" elapsed="0.114816"/>
+</kw>
+<kw name="Set TestRail Property">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-12T15:34:49.034386" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\test2\test3\test3-screenshot-2.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-12T15:34:49.034173" elapsed="0.000254"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-12T15:34:49.033920" elapsed="0.000565"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:34:48.917950" elapsed="0.116579"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-12T15:34:50.035061" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-12T15:34:49.034714" elapsed="1.000468"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-09-12T15:34:50.035566" elapsed="4.712453"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\test2\test3\test3-screenshot-2.png</doc>
+<status status="PASS" start="2025-09-12T15:34:37.413207" elapsed="17.335023"/>
+</test>
+<test id="s1-s2-t4" name="test4" line="29">
+<kw name="Launch browser test" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:34:54.749379" level="INFO">Opening browser 'chrome' to base url 'https://www.facebook.com/'.</msg>
+<arg>https://www.facebook.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-12T15:34:54.749250" elapsed="12.198989"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-12T15:35:06.948411" elapsed="0.022146"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-12T15:35:06.970726" elapsed="0.001267"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:34:54.749048" elapsed="12.223054"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:35:06.972705" level="INFO">${tcname} = test4</msg>
+<arg>${tcname}</arg>
+<arg>test4</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-12T15:35:06.972447" elapsed="0.000318"/>
+</kw>
+<kw name="Take Screenshot TestRail">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-12T15:35:06.973300" level="INFO">${screenshot_dir} = Screenshots/test2/test4</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots/test2/${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-12T15:35:06.973172" elapsed="0.000149"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-12T15:35:06.973981" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\test\Screenshots\test2\test4"&gt;C:\project\test\Screenshots\test2\test4&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-12T15:35:06.973393" elapsed="0.000638"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-12T15:35:07.703642" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/test2/test4/test4-screenshot-2.png"&gt;&lt;img src="Screenshots/test2/test4/test4-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-12T15:35:07.703776" level="INFO">${path} = C:\project\test\windows-reports\Screenshots\test2\test4\test4-screenshot-2.png</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-12T15:35:06.974117" elapsed="0.729684"/>
+</kw>
+<kw name="Set TestRail Property">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-12T15:35:07.704563" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\test2\test4\test4-screenshot-2.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-12T15:35:07.704275" elapsed="0.000339"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-12T15:35:07.703986" elapsed="0.000693"/>
+</kw>
+<status status="PASS" start="2025-09-12T15:35:06.972988" elapsed="0.731741"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-12T15:35:08.705797" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-12T15:35:07.704973" elapsed="1.000934"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-09-12T15:35:08.706250" elapsed="3.617832"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\test\windows-reports\Screenshots\test2\test4\test4-screenshot-2.png</doc>
+<status status="PASS" start="2025-09-12T15:34:54.748722" elapsed="17.575571"/>
+</test>
+<status status="PASS" start="2025-09-12T15:34:17.187726" elapsed="55.137151"/>
+</suite>
+<status status="PASS" start="2025-09-12T15:33:35.270608" elapsed="97.054938"/>
+</suite>
+<statistics>
+<total>
+<stat pass="8" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="HRLITE" id="s1" pass="8" fail="0" skip="0">HRLITE</stat>
+<stat name="Test" id="s1-s1" pass="4" fail="0" skip="0">HRLITE.Test</stat>
+<stat name="Test2" id="s1-s2" pass="4" fail="0" skip="0">HRLITE.Test2</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
